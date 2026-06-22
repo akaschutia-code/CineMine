@@ -168,12 +168,12 @@ const Footer = () => {
         <div className="flex items-center gap-1" style={{ fontFamily: "'Courier New', monospace", fontSize: '0.62rem', letterSpacing: '0.12em', color: 'rgba(255,255,255,0.15)' }}>
           <span>BUILT BY</span>
           <a
-            href="https://fullstackpallab.vercel.app"
+            href="#"
             style={{ color: 'rgba(230,57,70,0.6)', textDecoration: 'none', marginLeft: 4, transition: 'color 0.2s' }}
             onMouseEnter={e => e.currentTarget.style.color = '#e63946'}
             onMouseLeave={e => e.currentTarget.style.color = 'rgba(230,57,70,0.6)'}
           >
-            FULLSTACKPALLAB
+            AKASH CHUTIA
           </a>
         </div>
       </div>
